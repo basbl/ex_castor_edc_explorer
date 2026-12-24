@@ -68,7 +68,7 @@ defmodule CastorEDC.Explorer.MixProject do
   defp deps do
     [
       castor_edc(),
-      {:explorer, "~> 0.13.0"},
+      {:explorer, "~> 0.14.0"},
       {:excoveralls, "~> 0.18.5", only: :test},
       {:styler, "~> 1.12", only: [:dev, :test], runtime: false},
       {:credo, "~> 1.7.19", only: [:dev, :test], runtime: false},
